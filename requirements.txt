@@ -1,0 +1,4 @@
+pytest
+pandas
+scipy
+python-dotenv
